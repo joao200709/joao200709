@@ -3,7 +3,7 @@
 <div align="center">
 
 🎓 Estudante de **Sistemas de Informação** no CESMAC &nbsp;|&nbsp; 📍 Maceió - AL
-🌱 Em constante aprendizado, sempre buscando melhorar
+🌱 Em constante aprendizado — um commit de cada vez
 
 </div>
 
@@ -30,6 +30,8 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 </div>
 
@@ -62,6 +64,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-paulo-de-castro-portela-a72a61371)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joao200709)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaopaulodecastroportela@gmail.com)
 
 </div>
 
@@ -69,6 +72,6 @@
 
 <div align="center">
 
-⭐ "Encare seu trabalho como uma coisa viva — sua tarefa é enchê-lo de vida e fazer com que os outros sintam isso." — Robert Greene
+⭐ *"Encare seu trabalho como uma coisa viva — sua tarefa é enchê-lo de vida e fazer com que os outros sintam isso."* — Robert Greene
 
 </div>
