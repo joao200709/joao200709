@@ -1,16 +1,74 @@
-## Hi there 👋
+# Olá, eu sou o João Paulo! 👋
 
-<!--
-**joao200709/joao200709** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+🎓 Estudante de **Sistemas de Informação** no CESMAC &nbsp;|&nbsp; 📍 Maceió - AL
+🌱 Em constante aprendizado — um commit de cada vez
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## ✨ Sobre mim
+
+- 🎓 Cursando **Sistemas de Informação** no CESMAC
+- 💻 Estudando **HTML, CSS, JavaScript e Python**
+- 🔨 Construindo projetos reais para fixar os fundamentos
+- 🚀 Interesse em: desenvolvimento web, lógica de programação e boas práticas de código
+- 🤝 Aberto a colaborações, feedbacks e oportunidades de aprendizado
+
+---
+
+## 🛠️ Tecnologias e Ferramentas
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+</div>
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+![João Paulo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=joao200709&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true)
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=joao200709&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=joao200709&theme=tokyonight&locale=pt_BR)
+
+</div>
+
+---
+
+## 📌 Projetos em Destaque
+
+- 🗂️ **[capetro-lims](https://github.com/joao200709/capetro-lims)** — Sistema LIMS simples com banco de dados SQLite para uma empresa de asfaltos
+- 🌐 **[TechLaco](https://github.com/willUlisses/TechLaco)** — Projeto acadêmico de criação de portfólio para desenvolvedores Jr
+
+---
+
+## 📬 Contato
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-paulo-de-castro-portela-a72a61371)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joao200709)
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ *"O aprendizado não termina — ele só muda de fase."*
+
+</div>
