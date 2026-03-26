@@ -3,7 +3,7 @@
 <div align="center">
 
 🎓 Estudante de **Sistemas de Informação** no CESMAC &nbsp;|&nbsp; 📍 Maceió - AL
-🌱 Em constante aprendizado — um commit de cada vez
+🌱 Em constante aprendizado, sempre buscando melhorar
 
 </div>
 
@@ -69,6 +69,6 @@
 
 <div align="center">
 
-⭐ *"O aprendizado não termina — ele só muda de fase."*
+⭐ "Encare seu trabalho como uma coisa viva — sua tarefa é enchê-lo de vida e fazer com que os outros sintam isso." — Robert Greene
 
 </div>
