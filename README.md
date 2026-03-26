@@ -3,7 +3,7 @@
 <div align="center">
 
 🎓 Estudante de **Sistemas de Informação** no CESMAC &nbsp;|&nbsp; 📍 Maceió - AL
-🌱 Em constante aprendizado — um commit de cada vez
+🌱 Em constante aprendizado, buscando sempre melhorar
 
 </div>
 
@@ -53,7 +53,7 @@
 
 ## 📌 Projetos em Destaque
 
-- 🗂️ **[capetro-lims](https://github.com/joao200709/capetro-lims)** — Sistema LIMS simples com banco de dados SQLite para uma empresa de asfaltos
+- 🗂️ **[capetro-lims](https://github.com/joao200709/capetro-lims)** — Sistema LIMS simples com banco de dados integrado para uma empresa de asfaltos
 - 🌐 **[TechLaco](https://github.com/willUlisses/TechLaco)** — Projeto acadêmico de criação de portfólio para desenvolvedores Jr
 
 ---
