@@ -72,6 +72,6 @@
 
 <div align="center">
 
-⭐ *"Encare seu trabalho como uma coisa viva — sua tarefa é enchê-lo de vida e fazer com que os outros sintam isso."* — Robert Greene
+⭐ *"Encare seu trabalho como uma coisa viva, sua tarefa é enchê-lo de vida e fazer com que os outros sintam isso."* — Robert Greene
 
 </div>
